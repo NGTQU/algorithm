@@ -16,7 +16,6 @@ const reverseList = (head) => {
   while (current != null) {
     let next = current.next;
     current.next = previous;
-
     previous = current;
     current = next;
   }
